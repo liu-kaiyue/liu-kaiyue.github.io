@@ -33,7 +33,7 @@ description: Curriculum vitae for Kaiyue Liu.
 
 ## Service
 
-- Reviewer: *Information Technology and Management*
+- Reviewer: _Information Technology and Management_
 - Conference Reviewer: ICIS 2026; HICSS 58, 59
 - Panelist, Senior Student Panel, AMCIS 2026
 - Volunteer, UTA Annual Analytics & AI Symposium, 2023, 2024
